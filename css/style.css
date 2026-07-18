@@ -1,0 +1,132 @@
+/* Background Image */
+h2{
+    font-family: "Cinzel", serif;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+body{
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+/* Login Card */
+.card {
+    background: rgba(255, 255, 255, 0.4);
+}
+    backdrop-filter: blur(10px);          /* Glass effect */
+    -webkit-backdrop-filter: blur(10px);  /* Safari support */
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+
+    color: white;
+}
+
+/* Button */
+
+.btn-primary{
+    background-color: #6f42c1;
+    border: none;
+}
+
+.btn-primary:hover{
+    background-color: #59359a;
+}
+/* Hero Section */
+
+/* HERO SECTION */
+
+.hero{
+
+    background-image: url("../images/hero.jpg");
+
+    height:90vh;
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+/* Hero Heading */
+
+.hero h1{
+
+    font-family:"Cinzel",serif;
+
+    text-shadow:3px 3px 8px black;
+
+}
+
+/* Hero Paragraph */
+
+.hero p{
+
+    font-size:22px;
+
+    text-shadow:2px 2px 5px black;
+
+}
+
+/* Cards */
+
+.card{
+
+    transition:0.4s;
+
+    border:none;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0px 10px 20px rgba(0,0,0,0.4);
+
+}
+
+/* Footer */
+
+footer{
+
+    font-size:18px;
+
+}
+.card img{
+    object-fit: cover;
+}
+
+.card:hover{
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+h1{
+    font-family: "Cinzel", serif;
+}
+.art-card{
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+h1{
+    font-family: "Cinzel", serif;
+    color: #5B4636;
+}
+
+h4,h5{
+    color: #6B4F3B;
+}
+
+p{
+    color: #444;
+    line-height: 1.8;
+}
